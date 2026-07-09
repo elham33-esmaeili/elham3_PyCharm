@@ -22,21 +22,6 @@ A desktop application for managing daily tasks, developed with **Python**, **Tki
 - SQLite3
 - ttk (Treeview, Combobox)
 
-## 🚀 How to Run
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/YourUsername/YourRepository.git
-   ```
-
-2. Open the project folder.
-
-3. Run the project:
-
-   ```bash
-   python main.py
-   ```
-
 ## 👩‍🎓 Project Information
 
 **Course:** Software Development
